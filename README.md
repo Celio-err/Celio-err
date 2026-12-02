@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Celio%20de%20Deus%20Francisco%20Lirio%20Sousa%20Silva&fontSize=34&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%7C%20Web%20Builder%20%7C%20Open%20Source%20Enthusiast&descSize=17&descAlignY=58" alt="Header banner" width="100%"/>
 
-<a href="https://github.com/Celior-err">
+<a href="https://github.com/Celio-err">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&height=50&lines=Hi+there%2C+I'm+Celio+de+Deus+Francisco+Lirio+Sousa+Silva+%F0%9F%91%8B;Software+Engineer+%F0%9F%92%BB;Building+things+for+the+web+%F0%9F%8C%90;Open+Source+Enthusiast+%F0%9F%A4%9D;Always+learning%2C+never+surrendering+%F0%9F%9A%80" alt="Typing animation" />
 </a>
 
