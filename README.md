@@ -35,7 +35,7 @@
 
 | | |
 |---|---|
-| 🔭 **Working on** | [Project Name](https://github.com/Celior-err/project) |
+| 🔭 **Working on** | [Project Name](https://github.com/Celio-err/project) |
 | 🌱 **Learning** | Python · Django · System Design |
 | 👯 **Collaborating on** | Open-source developer tools |
 | 💬 **Ask me about** | Web development, Python, databases, Docker |
