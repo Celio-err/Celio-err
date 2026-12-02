@@ -24,7 +24,7 @@
 
 <!-- Live: Total Contributions | Current Streak | Longest Streak -->
 <a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com/?user=Celior-err&theme=tokyonight&hide_border=true&border_radius=15&background=1a1b2700&ring=7AA2F7&fire=FF9E64&currStreakLabel=7AA2F7&sideLabels=BB9AF7&currStreakNum=C0CAF5&sideNums=C0CAF5&dates=565F89&date_format=M%20j%5B%2C%20Y%5D&locale=en" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Celio-err&theme=tokyonight&hide_border=true&border_radius=15&background=1a1b2700&ring=7AA2F7&fire=FF9E64&currStreakLabel=7AA2F7&sideLabels=BB9AF7&currStreakNum=C0CAF5&sideNums=C0CAF5&dates=565F89&date_format=M%20j%5B%2C%20Y%5D&locale=en" alt="GitHub Streak" />
 </a>
 
 </div>
