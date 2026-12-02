@@ -58,7 +58,7 @@
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=Celio-err&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Celior-err&layout=compact&theme=tokyonight&hide_border=true&border_radius=15&langs_count=8" alt="Top languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Celio-err&layout=compact&theme=tokyonight&hide_border=true&border_radius=15&langs_count=8" alt="Top languages" />
 
 </div>
 
