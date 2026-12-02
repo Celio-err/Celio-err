@@ -79,8 +79,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Celio-err/Celior-err/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Celio-err/Celior-err/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Celio-err/Celio-err/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Celio-err/Celio-err/output/github-snake.svg" />
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Celior-err/Celio-err/output/github-snake.svg" />
 </picture>
 
@@ -93,7 +93,7 @@
 <div align="center">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=Celior-err&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="GitHub trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Celio-err&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="GitHub trophies" />
 </a>
 
 </div>
@@ -108,10 +108,10 @@
 
 <div align="center">
 
-<a href="https://github.com/Celior-err/repo-one">
+<a href="https://github.com/Celio-err/repo-one">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Celio-err&repo=repo-one&theme=tokyonight&hide_border=true&border_radius=15" alt="Repo one" />
 </a>
-<a href="https://github.com/Celior-err/repo-two">
+<a href="https://github.com/Celio-err/repo-two">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Celio-err&repo=repo-two&theme=tokyonight&hide_border=true&border_radius=15" alt="Repo two" />
 </a>
 
