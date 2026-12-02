@@ -57,7 +57,7 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Celior-err&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15&count_private=true&include_all_commits=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Celio-err&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15&count_private=true&include_all_commits=true" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Celior-err&layout=compact&theme=tokyonight&hide_border=true&border_radius=15&langs_count=8" alt="Top languages" />
 
 </div>
@@ -68,7 +68,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Celior-err&theme=tokyo-night&hide_border=true&area=true&radius=15&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Celio-err&theme=tokyo-night&hide_border=true&area=true&radius=15&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%" />
 
 </div>
 
@@ -79,9 +79,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Celior-err/Celior-err/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Celior-err/Celior-err/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Celior-err/Celior-err/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Celio-err/Celior-err/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Celio-err/Celior-err/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Celior-err/Celio-err/output/github-snake.svg" />
 </picture>
 
 </div>
@@ -109,10 +109,10 @@
 <div align="center">
 
 <a href="https://github.com/Celior-err/repo-one">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Celior-err&repo=repo-one&theme=tokyonight&hide_border=true&border_radius=15" alt="Repo one" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Celio-err&repo=repo-one&theme=tokyonight&hide_border=true&border_radius=15" alt="Repo one" />
 </a>
 <a href="https://github.com/Celior-err/repo-two">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Celior-err&repo=repo-two&theme=tokyonight&hide_border=true&border_radius=15" alt="Repo two" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Celio-err&repo=repo-two&theme=tokyonight&hide_border=true&border_radius=15" alt="Repo two" />
 </a>
 
 </div>
@@ -142,7 +142,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Celior-err&label=Profile%20views&color=7AA2F7&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Celio-err&label=Profile%20views&color=7AA2F7&style=flat-square" alt="Profile views" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer" width="100%"/>
 
