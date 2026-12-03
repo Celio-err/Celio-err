@@ -67,6 +67,16 @@
 
 ---
 
+## ✨ CELIO Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/celio-snake.svg" alt="Snake writing the name CELIO" width="640"/>
+
+</div>
+
+---
+
 ## 🐍 Contribution Snake
 
 <div align="center">
