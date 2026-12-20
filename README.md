@@ -1,76 +1,42 @@
 <div align="center">
 
-<br/>
+<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-header.svg" alt="Celio Sousa Silva, software developer. I turn ideas into working systems." width="100%"/>
 
-# Celio Sousa Silva
+<br/><br/>
 
-**Software developer. I turn ideas into working systems.**
-
-<sub>Celio de Deus Francisco Lirio Sousa Silva</sub>
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-7AA2F7?style=flat-square&logo=github&logoColor=0D1117&labelColor=24292e)](https://github.com/Celio-err/Portofolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7AA2F7?style=flat-square&logo=linkedin&logoColor=0D1117&labelColor=24292e)](https://www.linkedin.com/in/celiosousasilva1264/)
-[![Email](https://img.shields.io/badge/Email-7AA2F7?style=flat-square&logo=gmail&logoColor=0D1117&labelColor=24292e)](mailto:celiosousa1264@gmail.com)
-[![Followers](https://img.shields.io/github/followers/Celio-err?style=flat-square&logo=github&color=7AA2F7&labelColor=24292e&label=Followers)](https://github.com/Celio-err?tab=followers)
+[![Portfolio](https://img.shields.io/badge/Portfolio-C9A96E?style=for-the-badge&logo=github&logoColor=0B0F1A)](https://github.com/Celio-err/Portofolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C9A96E?style=for-the-badge&logo=linkedin&logoColor=0B0F1A)](https://www.linkedin.com/in/celiosousasilva1264/)
+[![Email](https://img.shields.io/badge/Email-C9A96E?style=for-the-badge&logo=gmail&logoColor=0B0F1A)](mailto:celiosousa1264@gmail.com)
+[![Followers](https://img.shields.io/github/followers/Celio-err?style=for-the-badge&logo=github&logoColor=C9A96E&color=C9A96E&labelColor=0B0F1A&label=Followers)](https://github.com/Celio-err?tab=followers)
 
 <br/>
 
-</div>
-
----
-
-## About
+<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-section-about.svg" alt="01 About" width="100%"/>
 
 I build web applications with Python and Django, and I care about how the pieces fit together: the data model, the interface, and the deployment around them. Right now I'm focused on system design and on shipping tools people actually use.
 
-| | |
-|:--|:--|
-| **Currently building** | [SPR-AAE-FECT](https://github.com/Celio-err/SPR-AAE-FECT), a planning and activity reporting system (Django + Tailwind CSS) |
-| **Learning** | Python, Django, system design |
-| **Open to** | Collaborating on open-source developer tools |
-| **Ask me about** | Web development, Python, databases, Docker |
+<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-about.svg" alt="Building: SPR-AAE-FECT, a planning and activity reporting system. Learning: Python, Django, system design. Collaborating: open-source developer tools. Ask me about: web development, Python, databases, Docker." width="100%"/>
 
----
+<br/>
 
-## Featured projects
+<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-section-projects.svg" alt="02 Featured projects" width="100%"/>
 
-<div align="center">
+<a href="https://github.com/Celio-err/SPR-AAE-FECT"><img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-card-1.svg" alt="SPR-AAE-FECT: planning and activity reporting system built with Django and Tailwind CSS" width="32%"/></a>
+<a href="https://github.com/Celio-err/SRE_12-03-2026"><img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-card-2.svg" alt="SRE_12-03-2026 repository" width="32%"/></a>
+<a href="https://github.com/Celio-err/Portofolio"><img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-card-3.svg" alt="Portofolio: personal portfolio repository" width="32%"/></a>
 
-<a href="https://github.com/Celio-err/SPR-AAE-FECT">
-  <img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/profile/pin-spr-aae-fect.svg" alt="SPR-AAE-FECT" />
-</a>
-<a href="https://github.com/Celio-err/SRE_12-03-2026">
-  <img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/profile/pin-sre.svg" alt="SRE_12-03-2026" />
-</a>
-<a href="https://github.com/Celio-err/Portofolio">
-  <img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/profile/pin-portofolio.svg" alt="Portofolio" />
-</a>
+<br/><br/>
 
-</div>
+<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-section-stack.svg" alt="03 Stack" width="100%"/>
 
----
+<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-stack.svg" alt="Frontend: HTML, CSS, Tailwind CSS, JavaScript. Backend: Python, Django, PostgreSQL. Tooling: Docker, Git, GitHub, Linux." width="100%"/>
 
-## Stack
+<br/>
 
-| | |
-|:--|:--|
-| **Frontend** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,tailwind,js&theme=light"><img src="https://skillicons.dev/icons?i=html,css,tailwind,js&theme=dark" alt="HTML, CSS, Tailwind CSS, JavaScript" height="40"></picture> |
-| **Backend** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,django,postgres&theme=light"><img src="https://skillicons.dev/icons?i=python,django,postgres&theme=dark" alt="Python, Django, PostgreSQL" height="40"></picture> |
-| **Tooling** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,git,github,linux&theme=light"><img src="https://skillicons.dev/icons?i=docker,git,github,linux&theme=dark" alt="Docker, Git, GitHub, Linux" height="40"></picture> |
-
----
-
-## Activity
-
-<div align="center">
+<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-section-activity.svg" alt="04 Activity" width="100%"/>
 
 <a href="https://git.io/streak-stats">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Celio-err&theme=default&hide_border=true&border_radius=12&background=00000000&ring=0969DA&fire=0969DA&dates=57606A&date_format=M%20j%5B%2C%20Y%5D&locale=en">
-    <img src="https://streak-stats.demolab.com/?user=Celio-err&theme=tokyonight&hide_border=true&border_radius=12&background=00000000&ring=7AA2F7&fire=7AA2F7&currStreakLabel=7AA2F7&sideLabels=C0CAF5&currStreakNum=C0CAF5&sideNums=C0CAF5&dates=565F89&date_format=M%20j%5B%2C%20Y%5D&locale=en" alt="GitHub contribution streak" />
-  </picture>
+  <img src="https://streak-stats.demolab.com/?user=Celio-err&theme=dark&background=0B0F1A&border=C9A96E55&stroke=C9A96E33&hide_border=false&border_radius=14&ring=C9A96E&fire=C9A96E&currStreakNum=F4EBD9&sideNums=F4EBD9&currStreakLabel=C9A96E&sideLabels=A29B8A&dates=7C776B&date_format=M%20j%5B%2C%20Y%5D&locale=en" alt="GitHub contribution streak" width="100%"/>
 </a>
 
 <br/>
@@ -78,16 +44,12 @@ I build web applications with Python and Django, and I care about how the pieces
 <img height="170" src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/profile/stats.svg" alt="GitHub stats" />
 <img height="170" src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/profile/top-langs.svg" alt="Top languages" />
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 <img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/celio-snake.svg" alt="A snake eating contributions to spell the name CELIO" width="600"/>
 
 <br/><br/>
 
-*"You can see me fail, but not with surrender."*
+<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/lux-footer.svg" alt="You can see me fail, but not with surrender." width="100%"/>
 
 </div>
