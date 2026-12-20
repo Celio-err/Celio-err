@@ -46,7 +46,6 @@ I build web applications with Python and Django, and I care about how the pieces
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Celio-err/Celio-err/main/assets/celio-snake.svg" alt="A snake eating contributions to spell the name CELIO" width="600"/>
 
 <br/><br/>
 
